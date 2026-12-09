@@ -73,10 +73,10 @@ Dataset de Kaggle [*Hourly energy demand generation and weather*](https://www.ka
 
 ### Opción 2: en local
 ```bash
-git clone https://github.com/TU_USUARIO/TU_REPO.git
-cd TU_REPO
+git clone https://github.com/escastel/ml_project_electricity_price_prediction.git
+cd ml_project_electricity_price_prediction
 pip install -r requirements.txt
-jupyter notebook proyecto_ml_precio_luz.ipynb
+jupyter notebook ml_project_electricity_price_prediction.ipynb
 ```
 
 **Requisitos:** Python 3.10+ y las librerías de `requirements.txt`. Se necesita `scikit-learn` 1.4 o superior (por `root_mean_squared_error`).
@@ -84,11 +84,18 @@ jupyter notebook proyecto_ml_precio_luz.ipynb
 ## 📁 Estructura del repositorio
 
 ```
-├── proyecto_ml_precio_luz.ipynb   # Notebook con todo el proyecto
+├── ml_project_electricity_price_prediction.ipynb   # Notebook con todo el proyecto
 ├── requirements.txt               # Dependencias
 └── README.md
 ```
 
 ## 📚 Tecnologías
 
-`Python` · `pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `scikit-learn`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
